@@ -1,5 +1,3 @@
-# **What is an REST API and how to build one with Firebase Functions**
-
 ## **First, what is an RESTful API?**
 
 A Representational State Transfer (or just REST) is a particular style of software architecture designed for network applications. A REST API is one of the most common APIs on the internet today. The pattern of a REST api is quite easy to build, these patterns can be used to make many different sources available from a web URL. This URL link can then be fetched/loaded onto a website or platform, making the data available within the application.
