@@ -1,5 +1,3 @@
-# Guest lectures
-
 ## **Label A**
 
 ### **Case: Fastis**
