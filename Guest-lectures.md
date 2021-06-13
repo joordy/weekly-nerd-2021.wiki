@@ -1,3 +1,4 @@
+# Guest lectures
 
 ## **Label A**
 
@@ -81,3 +82,7 @@ Syanta and Chanel work as Frontend Developers at Triple. They gave a presentatio
 ### **Case: Complexe en onbekende situaties**
 
 #### **Guest speakers: Dave Bitter & Alexander Muntz from Mirabeau**
+
+Dave's talk was inspiring. He gave specific reasons why you should not always go for a standard solution from React or Vue, but especially to look at solutions such as Next/Nuxt. Among other things, the focus of Server Side Rendering, Progressive Enhancement, SEO & Performances were the arguments why it is wise to go for a static site generator.
+
+He also said that it is good to enter the labor market as a T-shaped developer. In which, in my case, Front-end Development is the basis, but aspects such as User Interaction/Experience and Visual Design can certainly have an advantage.
