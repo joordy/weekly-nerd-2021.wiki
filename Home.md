@@ -14,3 +14,4 @@ Welcome to the weekly-nerd-2021 wiki!
 
 ## Sketchnotes 
 
+1. [Guest lectures](https://github.com/joordy/weekly-nerd-2021/wiki/Guest-lectures)
